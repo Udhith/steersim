@@ -1,0 +1,7 @@
+date: 2026-12-06T08:58:50+05:30
+isaac sim: 6.2.0-rc.14+release.52805.02189a84.gl
+gpu: NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 580.178.04
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics
+ram: 14Gi
+os: Ubuntu 24.04.5 LTS 7.0.0-43-generic
+full run: started 2026-12-06 08:58:50 +05:30, 45 batches of 30 robots, wall time 395 min (23,734 s of batch time), robots all at the origin (spacing 0 m), log: full_20261206_085850.log

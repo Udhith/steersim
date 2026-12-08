@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect x="0" y="0" width="760" height="452" rx="12" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker></defs>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1f2328">Each design is scored at one point on its centre line</text>
+<text x="24" y="48" font-size="11.5" fill="#59636e">Top view of the robot, not to scale</text>
+<g transform="rotate(-6 330 200)">
+<rect x="110" y="120" width="462" height="160" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
+<rect x="110" y="92" width="80" height="20" rx="4" fill="#d0d4d9" stroke="#8c959f" stroke-width="1.25"/><rect x="110" y="288" width="80" height="20" rx="4" fill="#d0d4d9" stroke="#8c959f" stroke-width="1.25"/><rect x="470" y="92" width="80" height="20" rx="4" fill="#d0d4d9" stroke="#8c959f" stroke-width="1.25"/><rect x="470" y="288" width="80" height="20" rx="4" fill="#d0d4d9" stroke="#8c959f" stroke-width="1.25"/>
+<line x1="150" y1="112" x2="150" y2="288" stroke="#c8ccd1" stroke-width="1.25" stroke-dasharray="4 4"/>
+<line x1="510" y1="112" x2="510" y2="288" stroke="#c8ccd1" stroke-width="1.25" stroke-dasharray="4 4"/>
+<line x1="110" y1="200" x2="572" y2="200" stroke="#c8ccd1" stroke-width="1.25" stroke-dasharray="4 4"/>
+</g>
+<line x1="40" y1="250" x2="720" y2="250" stroke="#0072B2" stroke-width="2.5"/>
+<text x="600" y="240" fill="#1f2328">path</text>
+<line x1="151.0" y1="218.8" x2="151.0" y2="250" stroke="#1f2328" stroke-width="1.6"/><circle cx="151.0" cy="250" r="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.25"/><circle cx="151.0" cy="218.8" r="5" fill="#1f2328"/><text x="161.0" y="238.4" font-size="11.5" fill="#1f2328">e at R</text><line x1="330.0" y1="200.0" x2="330.0" y2="250" stroke="#1f2328" stroke-width="1.6"/><circle cx="330.0" cy="250" r="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.25"/><circle cx="330.0" cy="200.0" r="5" fill="#1f2328"/><text x="340.0" y="229.0" font-size="11.5" fill="#1f2328">e at M</text><line x1="509.0" y1="181.2" x2="509.0" y2="250" stroke="#1f2328" stroke-width="1.6"/><circle cx="509.0" cy="250" r="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.25"/><circle cx="509.0" cy="181.2" r="5" fill="#1f2328"/><text x="519.0" y="219.6" font-size="11.5" fill="#1f2328">e at F</text>
+<line x1="592" y1="166" x2="670" y2="157.8" stroke="#8c959f" stroke-width="1.25" marker-end="url(#arrow)"/>
+<text x="592" y="146" font-size="11.5" fill="#59636e">driving direction</text>
+<text x="151.0" y="364" text-anchor="middle" font-weight="600" fill="#1f2328">R: rear-axle midpoint</text>
+<text x="151.0" y="380" text-anchor="middle" font-size="11.5" fill="#59636e">Ackermann</text>
+<text x="330" y="364" text-anchor="middle" font-weight="600" fill="#1f2328">M: chassis midpoint</text>
+<text x="330" y="380" text-anchor="middle" font-size="11.5" fill="#59636e">skid steer, independent</text>
+<text x="509.0" y="364" text-anchor="middle" font-weight="600" fill="#1f2328">F: front-axle midpoint</text>
+<text x="509.0" y="380" text-anchor="middle" font-size="11.5" fill="#59636e">pivot bogie</text>
+<text x="24" y="412" font-size="11.5" fill="#59636e">e = distance from the point to the nearest path point (open circle), at right angles to the path.</text>
+<text x="24" y="428" font-size="11.5" fill="#59636e">Positive when the robot is left of the path. Only the guidance point's largest e decides a pass: at most 0.30 m.</text>
+</svg>

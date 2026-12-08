@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "steersim: four steering designs for a campus waste-collection robot, compared in MuJoCo and NVIDIA Isaac Sim"
+abstract: >-
+  Simulation of skid steer, Ackermann, independent four-wheel steering and a passive pivot bogie on one chassis,
+  driven by one closed-loop path follower along nine test paths, in MuJoCo 3.16.0 and NVIDIA Isaac Sim 6.2.
+type: software
+authors:
+  - given-names: Udhith
+    family-names: Narayan
+    affiliation: "Department of Robotics and AI, Nitte Meenakshi Institute of Technology, Bengaluru, India"
+  - given-names: Amit
+    affiliation: "Department of Robotics and AI, Nitte Meenakshi Institute of Technology, Bengaluru, India"
+  - given-names: Advika
+    affiliation: "Department of Robotics and AI, Nitte Meenakshi Institute of Technology, Bengaluru, India"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/Udhith/steersim"
+keywords:
+  - mobile robot
+  - steering
+  - path following
+  - MuJoCo
+  - Isaac Sim
+  - simulation

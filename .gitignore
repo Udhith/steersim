@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv*/
+
+# made on your computer by Isaac Sim and run_paper.sh
+robots/usd/
+results/isaac/
+*.tar.gz
+
+# tools
+.pytest_cache/

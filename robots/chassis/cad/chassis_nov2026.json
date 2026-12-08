@@ -1,0 +1,509 @@
+{
+ "source": "Fusion document 'Chassis Design nov2026' (project Waste Collection Robot, folder Steering Design Nov2026), read 12 Nov 2026 via the Fusion API; document not modified.",
+ "cad_frame": "x lateral (+x = robot right), y fore-aft (+y toward front wheels), z up; mm; origin on the steering axis at the bearing-plate underside plane; ground at z = -299.6 mm",
+ "masses_note": "Every body in the CAD is assigned Steel (7.85 g/cc), so Fusion masses are NOT usable (it reports 188 kg total). Volumes, positions and inertia SHAPES are used; masses come from the assumed material table below.",
+ "assumed_material_densities_g_cc": {
+  "aluminium (profiles, sheet, 30x30/30x60 bodies)": 2.7,
+  "ABS (battery enclosure)": 1.05,
+  "printed clamp (PA-CF/PETG-CF)": 1.2,
+  "everything else": "left as CAD steel 7.85"
+ },
+ "battery_kg": {
+  "value": 15.5,
+  "src": "project note suspension_spring_selection.md (assumed 36V 50Ah LiFePO4, ~15.5 kg); CAD block is 96.8 kg at steel density"
+ },
+ "hub_motor_total_kg": {
+  "value": 2.96,
+  "src": "params.yaml m_wheel (datasheet weight per hub motor); rotating wheel mass = 2.96 - stator(0.631 CAD-steel)"
+ },
+ "groups_cad_frame": {
+  "main": {
+   "m_kg": 35.1203,
+   "com_cm": [
+    0.1274,
+    38.4886,
+    4.7759
+   ],
+   "I0": [
+    132757.97,
+    19677.29,
+    136115.99,
+    -366.54,
+    8367.75,
+    32.41
+   ]
+  },
+  "bogie": {
+   "m_kg": 2.6003,
+   "com_cm": [
+    -0.0,
+    0.0,
+    -4.499
+   ],
+   "I0": [
+    89.44,
+    136.94,
+    80.78,
+    -0.74,
+    0.0,
+    -0.0
+   ]
+  },
+  "arm_R": {
+   "m_kg": 1.3959,
+   "com_cm": [
+    11.5861,
+    0.1075,
+    -15.6386
+   ],
+   "I0": [
+    361.04,
+    569.35,
+    220.5,
+    -1.82,
+    2.35,
+    261.72
+   ]
+  },
+  "arm_L": {
+   "m_kg": 1.3959,
+   "com_cm": [
+    -11.5862,
+    -0.1075,
+    -15.6382
+   ],
+   "I0": [
+    361.02,
+    569.34,
+    220.51,
+    -1.82,
+    -2.35,
+    -261.72
+   ]
+  },
+  "wheel_RR": {
+   "m_kg": 5.5402,
+   "com_cm": [
+    16.4852,
+    0.1136,
+    -17.46
+   ],
+   "I0": [
+    2097.12,
+    3418.21,
+    1729.33,
+    -10.38,
+    10.99,
+    1594.66
+   ]
+  },
+  "wheel_RL": {
+   "m_kg": 5.5402,
+   "com_cm": [
+    -16.4854,
+    -0.1136,
+    -17.4594
+   ],
+   "I0": [
+    2096.99,
+    3418.09,
+    1729.35,
+    -10.38,
+    -10.99,
+    -1594.61
+   ]
+  },
+  "wheel_FR": {
+   "m_kg": 5.5402,
+   "com_cm": [
+    43.5352,
+    110.8936,
+    -17.46
+   ],
+   "I0": [
+    70227.44,
+    12413.06,
+    78854.51,
+    -26747.0,
+    10727.01,
+    4211.27
+   ]
+  },
+  "wheel_FL": {
+   "m_kg": 5.5402,
+   "com_cm": [
+    -42.8952,
+    110.8864,
+    -17.46
+   ],
+   "I0": [
+    70218.18,
+    12106.55,
+    78538.76,
+    26351.96,
+    10726.26,
+    -4149.34
+   ]
+  }
+ },
+ "geometry_mm": {
+  "wheel_radius": 125.0,
+  "wheel_bbox_width": 76.0,
+  "tyre_designation": "10 x 2.125 in (54 mm) per design notes",
+  "wheel_centre_z": -174.6,
+  "rear_wheel_centre_x": [
+   162.7,
+   -162.7
+  ],
+  "rear_wheel_centre_y": 0.0,
+  "front_wheel_centre_x": [
+   433.2,
+   -426.8
+  ],
+  "front_wheel_centre_y": 1108.9,
+  "arm_pivot_x": [
+   25.0,
+   -25.0
+  ],
+  "arm_pivot_z": -147.0,
+  "arm_axis": "along fore-aft (CAD y)",
+  "pivot_axis_xy": [
+   0.0,
+   0.0
+  ]
+ },
+ "suspension_design_notes": {
+  "src": "suspension_spring_selection.md (design values, not measurements)",
+  "spring_rate_N_per_mm": 123.0,
+  "lever_to_strut_mm": 66.2,
+  "lever_to_tyre_mm": 137.7,
+  "spring_compression_at_rest_mm": 8.3,
+  "design_load_per_wheel_kg": 50.0,
+  "bump_limit_deg": 9.3,
+  "droop_limit_deg": 5.5
+ },
+ "boxes_main_mm": {
+  "frame front cross": [
+   -271.8,
+   1270,
+   -191.5,
+   278.2,
+   1300,
+   -131.5
+  ],
+  "frame side rail R": [
+   278.2,
+   170,
+   -221.5,
+   308.2,
+   1300,
+   -161.5
+  ],
+  "frame side rail L": [
+   -301.8,
+   170,
+   -221.5,
+   -271.8,
+   1300,
+   -161.5
+  ],
+  "frame post R": [
+   176,
+   170,
+   -161.5,
+   206,
+   230,
+   32.5
+  ],
+  "frame post L": [
+   -206,
+   170,
+   -161.5,
+   -176,
+   230,
+   32.5
+  ],
+  "frame top cross": [
+   -206,
+   -31.5,
+   2.5,
+   206,
+   28.5,
+   32.5
+  ],
+  "frame rear stub R": [
+   176,
+   170,
+   -221.5,
+   278.2,
+   200,
+   -161.5
+  ],
+  "frame rear stub L": [
+   -271.8,
+   170,
+   -221.5,
+   -176,
+   200,
+   -161.5
+  ],
+  "battery platform rail R": [
+   146,
+   -31.5,
+   32.5,
+   206,
+   230,
+   62.5
+  ],
+  "battery platform rail L": [
+   -206,
+   -31.5,
+   32.5,
+   -146,
+   230,
+   62.5
+  ],
+  "battery platform front": [
+   -146,
+   -31.5,
+   32.5,
+   146,
+   28.5,
+   62.5
+  ],
+  "battery platform rear": [
+   -146,
+   170,
+   32.5,
+   146,
+   230,
+   62.5
+  ],
+  "battery sheet": [
+   -206,
+   -31.5,
+   62.5,
+   206,
+   230,
+   65.5
+  ],
+  "enclosure tray": [
+   -178.5,
+   -25.5,
+   65.5,
+   178.5,
+   227.5,
+   145.5
+  ],
+  "enclosure cover": [
+   -177,
+   -24,
+   145.5,
+   177,
+   226,
+   310
+  ],
+  "battery case": [
+   -165,
+   -6,
+   74.5,
+   165,
+   208,
+   246.5
+  ],
+  "bearing plate": [
+   -150,
+   -60,
+   0,
+   150,
+   60,
+   2.5
+  ],
+  "bearing": [
+   -56,
+   -56,
+   -20.2,
+   56,
+   56,
+   0
+  ],
+  "fp post R rear": [
+   278.2,
+   950,
+   -161.5,
+   308.2,
+   980,
+   5.5
+  ],
+  "fp post R front": [
+   278.2,
+   1270,
+   -161.5,
+   308.2,
+   1300,
+   5.5
+  ],
+  "fp post L rear": [
+   -301.8,
+   950,
+   -161.5,
+   -271.8,
+   980,
+   5.5
+  ],
+  "fp post L front": [
+   -301.8,
+   1270,
+   -161.5,
+   -271.8,
+   1300,
+   5.5
+  ],
+  "fp side member R": [
+   278.2,
+   950,
+   5.5,
+   308.2,
+   1300,
+   35.5
+  ],
+  "fp side member L": [
+   -301.8,
+   950,
+   5.5,
+   -271.8,
+   1300,
+   35.5
+  ],
+  "fp cross rear": [
+   -271.8,
+   950,
+   5.5,
+   278.2,
+   980,
+   35.5
+  ],
+  "fp cross front": [
+   -271.8,
+   1270,
+   5.5,
+   278.2,
+   1300,
+   35.5
+  ],
+  "fp centre member": [
+   -11.8,
+   980,
+   5.5,
+   18.2,
+   1270,
+   35.5
+  ],
+  "fp plate": [
+   -301.8,
+   950,
+   35.5,
+   308.2,
+   1300,
+   38.5
+  ]
+ },
+ "boxes_bogie_mm": {
+  "bogie plate": [
+   -90,
+   -65,
+   -27.8,
+   90,
+   65,
+   -25.2
+  ],
+  "bogie rail R": [
+   10,
+   -65,
+   -57.8,
+   40,
+   65,
+   -27.8
+  ],
+  "bogie rail L": [
+   -40,
+   -65,
+   -57.8,
+   -10,
+   65,
+   -27.8
+  ],
+  "bogie upright R": [
+   10,
+   -15,
+   -127.8,
+   40,
+   15,
+   -57.8
+  ],
+  "bogie upright L": [
+   -40,
+   -15,
+   -127.8,
+   -10,
+   15,
+   -57.8
+  ]
+ },
+ "removable_from_main": {
+  "note": "Parts already included in groups_cad_frame.main. Reconstructed from the per-part values read from Fusion (diagonal terms) plus point-mass product terms; own products about each part's COM assumed zero (box-like parts). Approximate to a few percent of these parts' inertia.",
+  "battery": {
+   "m_kg": 15.5,
+   "com_cm": [
+    0.0,
+    10.1,
+    15.97
+   ],
+   "I0": [
+    6523.41,
+    5751.09,
+    3579.09,
+    -0.0,
+    -2500.1,
+    -0.0
+   ]
+  },
+  "enclosure_tray": {
+   "m_kg": 0.764,
+   "com_cm": [
+    0.14,
+    10.28,
+    8.84
+   ],
+   "I0": [
+    208.45,
+    175.42,
+    254.4,
+    -1.1,
+    -69.43,
+    -0.95
+   ]
+  },
+  "enclosure_cover": {
+   "m_kg": 1.341,
+   "com_cm": [
+    0.33,
+    9.7,
+    25.81
+   ],
+   "I0": [
+    1171.22,
+    1136.67,
+    444.64,
+    -4.29,
+    -335.73,
+    -11.42
+   ]
+  }
+ },
+ "boxes_battery_group": [
+  "enclosure tray",
+  "enclosure cover",
+  "battery case"
+ ]
+}

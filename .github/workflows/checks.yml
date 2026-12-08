@@ -1,0 +1,17 @@
+# Runs the checks that need no Isaac Sim or GPU, then the whole run script with the Isaac Sim stand-in.
+name: checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python venv for the MuJoCo side
+        run: bash run_paper.sh setup
+      - name: Checks without Isaac Sim
+        run: bash run_paper.sh check
+      - name: Run script end to end with the Isaac Sim stand-in
+        run: ISAAC_SIM_DIR=$PWD/tests/fake_isaac bash run_paper.sh smoke

@@ -1,0 +1,6 @@
+# MuJoCo side of the project: the checks, the MuJoCo runs and the comparison figure.
+# mujoco is pinned to the version the paper's MuJoCo results were made with (results/mujoco_reference/main.csv);
+# tests/test_mujoco_reference.py checks that your install reproduces them.
+numpy>=2.0
+mujoco==3.16.0
+matplotlib>=3.9
